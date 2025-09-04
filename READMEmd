@@ -1,0 +1,38 @@
+📄 README.md
+# 🚀 Simple Backend Boilerplate
+
+A super simple backend built with **Node.js + Express + SQLite**.  
+Perfect for beginners who want something that just works.
+
+---
+
+## 🔧 Setup
+
+1. Clone this repo:
+   ```bash
+   git clone https://github.com/sweeetpufff/simple-backend-boilerplate.git
+   cd simple-backend-boilerplate
+
+
+2. Install dependencies:
+
+npm install
+
+
+3. Start server:
+
+npm run dev
+
+
+Open: http://localhost:5000
+
+You should see ✅ Backend is running!
+
+📡 API Endpoints
+
+GET /api/users → Get all users
+
+POST /api/users → Add a user
+Example body:
+
+{ "name": "Kev" }
